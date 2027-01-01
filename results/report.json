@@ -1,0 +1,22 @@
+{
+  "trees": 64,
+  "depth": 4,
+  "threshold": -363,
+  "segments_simulated": 2123,
+  "mismatches": 0,
+  "test_f1": 0.954954954954955,
+  "test_precision": 0.9724770642201835,
+  "test_recall": 0.9380530973451328,
+  "test_auc_pr": 0.9887374510197986,
+  "test_auc_pr_float": 0.9887374510197985,
+  "latency_cycles_min": 643,
+  "latency_cycles_max": 643,
+  "fmax_mhz": 61.53,
+  "resources": {
+    "DP16KD": 2,
+    "MULT18X18D": 0,
+    "TRELLIS_FF": 707,
+    "TRELLIS_COMB": 3120
+  },
+  "latency_us_at_fmax": 10.45
+}
