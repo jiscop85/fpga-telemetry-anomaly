@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpga-telemetry-anomaly"
+version = "0.1.0"
+description = "Satellite telemetry anomaly detector in Verilog, bit-exact with its Python reference"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+synth = ["yowasp-yosys", "yowasp-nextpnr-ecp5"]
+
+[tool.setuptools]
+packages = ["fpga_anomaly"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
